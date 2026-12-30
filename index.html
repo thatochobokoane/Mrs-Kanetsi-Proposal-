@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Phomolo Legacy Programme — Confidential Proposal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Jost:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Client-side preview gate (replace with server-side auth before confidential live hosting) -->
+  <div id="access-gate" class="gate-overlay" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <p class="eyebrow">Confidential Proposal &middot; First Take &times; &bull;&bull;&bull;UNINTERRUPTED</p>
+      <h1 id="gate-title">The Phomolo Legacy Programme</h1>
+      <p>Prepared exclusively for <strong>Phomolo Group (Mrs. Kanetsi)</strong>. Enter the preview passphrase to view the proposal. <em>(Demo passphrase: <code>phomolo2027</code>)</em></p>
+      <form id="gate-form">
+        <label for="gate-pass" class="sr-only">Passphrase</label>
+        <input id="gate-pass" type="password" placeholder="Enter passphrase" autocomplete="off" required />
+        <button type="submit" class="btn btn-primary">Open Proposal</button>
+      </form>
+      <p id="gate-error" class="gate-error" aria-live="polite"></p>
+      <p class="gate-footnote">Note: Replace this preview gate with server-side password protection prior to sharing confidential commercial schedules.</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#welcome" class="brand">PHOMOLO <span class="brand-accent">Legacy</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <nav id="site-nav" class="site-nav" aria-label="Proposal sections">
+        <a href="#idea">The Idea</a>
+        <a href="#zones">Zones</a>
+        <a href="#stay">The Stay</a>
+        <a href="#packages">Campaigns</a>
+        <a href="#garden">The Land</a>
+        <a href="#archive">The Archive</a>
+        <a href="#metrics">Metrics</a>
+        <a href="#commercial">IP &amp; Fees</a>
+        <a href="#timeline">2027 Gantt</a>
+        <a href="#begin" class="nav-cta">Next Meeting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE 1: WELCOME -->
+    <section id="welcome" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Proposal &middot; Confidential &middot; 2027 Plan</p>
+          <h1>The Phomolo Legacy Programme <span class="accent-script">for generations</span></h1>
+          <p class="lead">Phomolo has given rest to travellers, livelihoods to people, and standing to a family. This proposal shows how that work can fill every season, feed a community, be recorded for generations, and keep growing after we have left.</p>
+          <p class="timing-note">We spent four months examining this from every commercial, agricultural, archival, and governance angle. That pause was deliberate: this is a long-haul institutional plan, not a quick campaign.</p>
+          <div class="hero-actions">
+            <a href="#idea" class="btn btn-primary">Explore the Proposal</a>
+            <a href="#begin" class="btn btn-outline">Book Follow-Up</a>
+          </div>
+          <div class="readiness-bar" id="readiness-bar" aria-live="polite">
+            <span><strong>Proposal Gate 1:</strong> Meeting Bookings: <em id="gate1-count">0</em></span>
+            <span><strong>Proposal Gate 2:</strong> Status-Quo &amp; Terms: <em>Pending Jan 4 Audit</em></span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/brand-inspiration-leader.png" alt="Executive leader in royal blue suit with blood red cap and shawl representing Phomolo brand inspiration" />
+          <p class="caption">Aesthetic &amp; colour inspiration: royal blue, blood red, and crisp white.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUR COMMITMENTS -->
+    <section class="commitments">
+      <div class="container grid-4">
+        <article class="commit-card"><h3>Full Houses, All Year</h3><p>A demand system for all four properties across peak, weekday, weekend, and off-peak periods.</p></article>
+        <article class="commit-card"><h3>Experiences Worth the Journey</h3><p>Curated tourism, diplomatic, and corporate packages built to inspire first stays and returns.</p></article>
+        <article class="commit-card"><h3>A Garden That Gives</h3><p>A peri-urban community farm near Ha Penapena supplying kitchens, neighbours, and local hospitality.</p></article>
+        <article class="commit-card"><h3>A Lifetime of Work, Kept</h3><p>Private family film, book, and album alongside an evergreen campaign photo archive.</p></article>
+      </div>
+    </section>
+
+    <!-- PAGE 2: THE IDEA -->
+    <section id="idea" class="section">
+      <div class="container">
+        <p class="eyebrow">Proposal &middot; Confidential</p>
+        <h2>From a Place to Stay to a <span class="accent-script">Legacy</span></h2>
+        <p class="section-intro">Most proposals begin with a problem. This one begins with what already exists: four properties, a reputation for respect and generosity, and land ready to do more.</p>
+        <div class="grid-3">
+          <div class="pillar-card pillar-blue"><h3>The Stay</h3><p>Positions the portfolio, fills quieter seasons, and raises the value of every booking.</p></div>
+          <div class="pillar-card pillar-red"><h3>The Land</h3><p>Grows food, skills, and community goodwill while building dependable hospitality supply.</p></div>
+          <div class="pillar-card pillar-light"><h3>The Archive</h3><p>Records decades of family work and supplies visual assets for years of future campaigns.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: PUBLIC VS PRIVATE -->
+    <section id="zones" class="section section-tint">
+      <div class="container">
+        <p class="eyebrow">Governance &middot; Separation Rules</p>
+        <h2>What Is Public &amp; What Is Private</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Zone</th><th>What It Covers</th><th>Visibility</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Public-Facing Business</strong></td><td>Properties, packages, campaigns, tourism offers, reviews, partner promotions</td><td><span class="pill pill-public">Public</span></td></tr>
+              <tr><td><strong>Advertising Shoots</strong></td><td>Staged and cast photography/video (10&ndash;15 cast participants) for campaigns</td><td><span class="pill pill-mixed">Private to Produce &middot; Public on Release</span></td></tr>
+              <tr><td><strong>Community Garden</strong></td><td>Training, camping, tree planting, low-cost sales, partner events</td><td><span class="pill pill-public">Public From Day One</span></td></tr>
+              <tr><td><strong>Family Legacy</strong></td><td>Family portraits, personal interviews, leather-bound album, personal 30-min film material</td><td><span class="pill pill-private">Private &middot; Family Approved</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rule-callout"><strong>Our Rule:</strong> Nothing from the family zone is published without written approval. Advertising shoots run on a separate brief, schedule, and crew from private family sessions.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 4: THE STAY -->
+    <section id="stay" class="section">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Public Business &middot; Baseline Pending</p>
+          <h2>The Stay: Four Properties, Four Roles</h2>
+          <p class="section-intro">Historical occupancy, rates, and promotional records remain unverified; all targets are set strictly after the January 2027 status-quo audit.</p>
+          <div class="property-list">
+            <div class="prop-item"><strong>Main Phomolo Guest House</strong><span>Flagship &middot; Business, groups, families, retreats &mdash; &ldquo;A flexible Maseru stay for work, rest, family and connection.&rdquo;</span></div>
+            <div class="prop-item"><strong>Hillside Cottage</strong><span>City convenience &mdash; &ldquo;The city is outside your door.&rdquo;</span></div>
+            <div class="prop-item"><strong>Village Court</strong><span>Home-like, private, longer stays &mdash; &ldquo;A more personal way to stay in Maseru.&rdquo;</span></div>
+            <div class="prop-item"><strong>Maseru East Hilltop</strong><span>Retreat and escape &mdash; &ldquo;Above the city, away from the ordinary.&rdquo;</span></div>
+          </div>
+          <p class="chain-strip">Audience &rarr; Need &rarr; Occasion &rarr; Package &rarr; Story &rarr; Campaign &rarr; Booking &rarr; Experience &rarr; Review &rarr; Repeat</p>
+        </div>
+        <div class="media-stack">
+          <div class="media-frame">
+            <img src="assets/hero-terrace.jpg" alt="Sunlit timber terrace overlooking highland hills with two chairs and round table" />
+            <p class="caption">Flagship terrace &amp; executive retreat setting.</p>
+          </div>
+          <div class="media-frame">
+            <img src="assets/stay-cottage.jpg" alt="Stone and thatch cottage set against highland slopes and blue sky" />
+            <p class="caption">Maseru East Hilltop &amp; cottage architecture.</p>
+          </div>
+          <div class="media-frame">
+            <img src="assets/stay-hilltop-terrace.jpg" alt="Highland lodge terrace with sculpture and mountain panorama" />
+            <p class="caption">December is one season inside the year&mdash;never the entire plan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: PACKAGES & CAMPAIGNS -->
+    <section id="packages" class="section section-dark">
+      <div class="container">
+        <p class="eyebrow eyebrow-light">Public Business &middot; Year-Round Demand</p>
+        <h2>Tourism Packages &amp; 2027 Campaigns</h2>
+        <div class="grid-4 campaign-grid">
+          <article class="campaign-card"><h3>QuietRepair</h3><p class="tag">Off-Peak Flagship &middot; Feb 1, 2027</p><p>Restorative weekday and low-season blocks pairing calm spaces, farm-to-table meals, and unhurried resets.</p></article>
+          <article class="campaign-card"><h3>Solstice &amp; Equinox</h3><p class="tag">Mar &middot; Jun &middot; Sep &middot; Dec 2027</p><p>Four seasonal highland editions anchoring night-sky stays, gatherings, and the flagship Summer Solstice.</p></article>
+          <article class="campaign-card"><h3>Documentary &amp; Broadcasters Stage</h3><p class="tag">Year-Round Niche</p><p>Location hospitality, crew hosting, and licensed access for filmmakers, policy convenings, and broadcasters.</p></article>
+          <article class="campaign-card"><h3>Holidays &amp; Special Days</h3><p class="tag">Calendar Peaks</p><p>Heritage, national, Easter, and diplomatic editions bundling dining with keepsakes and legacy vouchers.</p></article>
+        </div>
+        <div class="grid-2 media-pair">
+          <div class="media-frame">
+            <img src="assets/retreat-boardroom.jpg" alt="Strategic corporate retreat table overlooking lush mountains" />
+            <p class="caption">Strategic retreats, plenary sessions, and institutional convenings.</p>
+          </div>
+          <div class="media-frame">
+            <img src="assets/maseru-aerial.jpg" alt="Aerial view of Maseru valley, hills, and transport corridor" />
+            <p class="caption">Regional access, corridor positioning, and partner showcases.</p>
+          </div>
+        </div>
+        <div class="package-chips">
+          <span>The Quiet Night</span><span>The Strategic Retreat</span><span>Work From Phomolo</span><span>Stargazing at Phomolo</span>
+          <span>Lesotho Discovery Base</span><span>Diaspora Homecoming</span><span>Camp in the City</span><span>Easter City Adventure</span>
+          <span>Farm-to-Table Weekend</span><span>Plant a Tree, Keep a Legacy</span>
+        </div>
+        <p class="note-light"><strong>Fair Pricing:</strong> Guests pay the same Phomolo rate on every channel. Foreign-currency payments use a clear FX buffer procedure of <code>[5%]</code>.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 6: COMMUNITY GARDEN -->
+    <section id="garden" class="section">
+      <div class="container split-grid reverse">
+        <div class="media-stack">
+          <div class="media-frame">
+            <img src="assets/garden-harvest.jpg" alt="Grower in traditional blue and white attire holding a basket of fresh leafy greens" />
+            <p class="caption">Near Ha Penapena, peri-urban Maseru &mdash; public from day one.</p>
+          </div>
+          <div class="media-frame">
+            <img src="assets/landscape-sandstone.jpg" alt="Sandstone overhang and stream surrounded by green highland vegetation" />
+            <p class="caption">Water stewardship, soil care, and camping/tree-planting environment.</p>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Public From Day One &middot; WFP-Inspired Model</p>
+          <h2>The Community Garden</h2>
+          <p class="section-intro">Starting from dependable local demand, a subsistence-to-growth plot supplies Phomolo&rsquo;s kitchens, teaches practical agriculture, sells low-cost food locally, and lowers everyday transport mark-ups for neighbours and community green grocers.</p>
+          <ul class="clean-list">
+            <li><strong>Anchor Supply:</strong> Standing orders to all four Phomolo establishments, then hotels, restaurants, schools, hospitals, and NGOs.</li>
+            <li><strong>Training &amp; Low-Cost Sales:</strong> Hands-on skills development with affordable community access and self-sustaining reinvestment.</li>
+            <li><strong>Camping &amp; Tracked Trees:</strong> Visitors plant or sponsor trees they can follow over time&mdash;inspiring returns and referrals.</li>
+            <li><strong>6-Step Sequence:</strong> Assess &rarr; Map Demand &rarr; Pilot &rarr; Train &rarr; Supply &rarr; Grow.</li>
+          </ul>
+          <p class="rule-callout"><strong>Verification Rule:</strong> Land title, zoning, water access, soil tests, unit-cost-per-row modelling, and forestry advice come before launch. No &ldquo;organic&rdquo; or carbon-offset claims appear before certification.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7: THE ARCHIVE -->
+    <section id="archive" class="section section-tint">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow">Private Family &middot; Separate Advertising Library</p>
+          <h2>The Archive &amp; Family Legacy</h2>
+          <p class="section-intro">Preserving a lifetime of work for a reader 50 years from now&mdash;while equipping Phomolo with an organised visual library for years of future campaigns.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Deliverable</th><th>Purpose</th><th>Zone</th></tr></thead>
+              <tbody>
+                <tr><td><strong>30-Minute Film</strong></td><td>Places, people &amp; story for posterity</td><td>Separate private &amp; public cuts</td></tr>
+                <tr><td><strong>Large Framed Photographs</strong></td><td>Signature images for sites &amp; homes</td><td>Public &amp; private editions</td></tr>
+                <tr><td><strong>Coffee-Table Book</strong></td><td>Heirloom archival print volume</td><td>Family (optional public run)</td></tr>
+                <tr><td><strong>Leather-Bound Album</strong></td><td>Private family keepsake</td><td>Private only</td></tr>
+                <tr><td><strong>Phomolo Photo Archive</strong></td><td>Reusable campaign photo &amp; video bank</td><td>Public advertising</td></tr>
+                <tr><td><strong>Landscape Series</strong></td><td>Maseru, seasons &amp; night sky</td><td>Public &amp; advertising</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small-note">Production, printing, framing, and film costs are budgeted separately from consultancy and retainer fees. Cast advertising shoots (10&ndash;15 participants) never mix with private family sessions.</p>
+        </div>
+        <div class="media-frame">
+          <img src="assets/family-archive-book.jpg" alt="Open heritage family photo book and keepsake volume on wooden table" />
+          <p class="caption">Built for family privacy today and institutional memory decades from now.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8 & 9: IST + METRICS -->
+    <section id="metrics" class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <p class="eyebrow">IST Framework&trade; &middot; Evidence Over Assumptions</p>
+            <h2>Systems &amp; How We Measure Progress</h2>
+            <p class="section-intro">Our <strong>Institutional Systems Translation Framework&trade;</strong> turns intention into daily habits that survive staff absences, power cuts, and busy weeks: <em>Diagnose &rarr; Design &rarr; Translate &rarr; Deploy &rarr; Institutionalise &rarr; Measure &amp; Adapt</em>.</p>
+          </div>
+          <div class="media-frame">
+            <img src="assets/metrics-desk.jpg" alt="Commercial ledger, chart notebook, calculator, and pen on sunlit desk" />
+            <p class="caption">Verified baseline first; targets follow from evidence.</p>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="KPI categories">
+          <button class="tab-btn active" data-tab="gates" role="tab">2 Proposal Gates</button>
+          <button class="tab-btn" data-tab="commercial-kpis" role="tab">Stay &amp; Revenue</button>
+          <button class="tab-btn" data-tab="garden-kpis" role="tab">Garden &amp; Trees</button>
+          <button class="tab-btn" data-tab="legacy-kpis" role="tab">Archive &amp; Ops</button>
+        </div>
+
+        <div id="tab-gates" class="tab-panel active">
+          <div class="grid-2">
+            <div class="kpi-box"><h3>1. Qualified Follow-Up &amp; Package Conversions</h3><p>Tracked live via completed next-meeting bookings and priority-pillar selections submitted on this proposal page.</p></div>
+            <div class="kpi-box"><h3>2. Verified Status-Quo &amp; Asset Readiness</h3><p>Tracks completion of historical booking/rate records, confirmed imagery, partner verification, and signed commercial terms.</p></div>
+          </div>
+        </div>
+        <div id="tab-commercial-kpis" class="tab-panel">
+          <div class="table-wrap"><table>
+            <thead><tr><th>Area</th><th>Indicators</th><th>Cadence</th></tr></thead>
+            <tbody>
+              <tr><td>Occupancy</td><td>By property, sold room nights, ALOS, ADR, RevPAR, peak vs. off-peak</td><td>Monthly</td></tr>
+              <tr><td>Channels &amp; Conversion</td><td>Direct, OTA, corporate/NGO share; enquiries, response time, quote-to-booking, cancellations</td><td>Monthly</td></tr>
+              <tr><td>Packages &amp; Marketing</td><td>Units sold, margin, spend/stay, CPE, CAC, campaign revenue, ROMI</td><td>Monthly</td></tr>
+              <tr><td>Guests &amp; Partners</td><td>Reviews, repeat &amp; referral rate, LTV; partners activated &amp; partner bookings</td><td>Monthly / Quarterly</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div id="tab-garden-kpis" class="tab-panel">
+          <div class="table-wrap"><table>
+            <thead><tr><th>Area</th><th>Indicators</th><th>Cadence</th></tr></thead>
+            <tbody>
+              <tr><td>Community Garden</td><td>Land cultivated, yield, crop survival, growers trained, Phomolo supply %, low-cost sales, margin</td><td>Quarterly</td></tr>
+              <tr><td>Trees &amp; Climate</td><td>Trees planted, verified survival rate, participating visitors, return visits</td><td>Quarterly</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div id="tab-legacy-kpis" class="tab-panel">
+          <div class="table-wrap"><table>
+            <thead><tr><th>Area</th><th>Indicators</th><th>Cadence</th></tr></thead>
+            <tbody>
+              <tr><td>Archive &amp; Legacy</td><td>Approved interviews, milestones documented, assets delivered/used, written approvals</td><td>Per Milestone</td></tr>
+              <tr><td>Operations &amp; Continuity</td><td>SOPs completed, staff trained, reporting accuracy, continuity during absences</td><td>Monthly</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <p class="small-note"><strong>Review Rhythm:</strong> Weekly operational update &middot; Monthly commercial dashboard &middot; Quarterly reviews (Months 3, 6, 9) &middot; Annual review (Month 12).</p>
+      </div>
+    </section>
+
+    <!-- PAGE 10 & 11: IP & FEES -->
+    <section id="commercial" class="section section-tint">
+      <div class="container">
+        <p class="eyebrow">Legal &amp; Commercial Terms &middot; Draft For Legal Review</p>
+        <h2>Partnership, IP Ownership &amp; Fees</h2>
+        <div class="grid-3">
+          <div class="info-card"><h3>Phomolo Group Owns</h3><p>Land, properties, brand identity, guest records, community garden land, and commissioned family archive/book deliverables (protected by written consent).</p></div>
+          <div class="info-card"><h3>First Take &times; &bull;&bull;&bull;UNINTERRUPTED</h3><p>IST Framework&trade;, diagnostic templates, package-design methodology, campaign architecture, reusable scripts, and original written concepts.</p></div>
+          <div class="info-card"><h3>Shared &amp; Licensed</h3><p>Joint concepts use a signed <strong>Contribution Record</strong> (Intellectual / Financial / Operational). Phomolo licenses methods for its sites; funding approved packages gives <strong>2&times; direct-investment recovery</strong> without transferring IP.</p></div>
+        </div>
+
+        <h3 class="subhead">Three Commercial Layers (Plus Separate Pass-Through Costs)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Layer</th><th>What It Covers</th><th>Basis</th><th>Due</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Consultancy Fee</strong></td><td>Initial site visit, baseline audit, positioning, package &amp; farm architecture, SOPs, KPI framework</td><td><code>[LSL Amount]</code></td><td><code>[Deposit on signing, balance on baseline]</code></td></tr>
+              <tr><td><strong>Monthly Retainer</strong></td><td>11-month implementation (Feb&ndash;Dec 2027): campaigns, social, outreach, tracking, SOPs, reporting</td><td><code>[LSL / month]</code></td><td>Monthly in advance <em>(requires SLA)</em></td></tr>
+              <tr><td><strong>Commission</strong></td><td>Originated bookings, corporate/NGO/ministry accounts, conferences, packages, repeats &amp; referrals</td><td><code>[Agreed %]</code> on original price</td><td><code>[Monthly / quarterly statement]</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note">Guest prices are never inflated for commission. Production, 30-min film, framing, book/album printing, paid media, garden setup, extra travel, and specialist legal/forestry/agricultural advice are budgeted separately. Subject to review by a Lesotho-qualified lawyer.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 12: 2027 GANTT -->
+    <section id="timeline" class="section">
+      <div class="container">
+        <p class="eyebrow">Schedule &middot; Jan 4 Pre-Phase &rarr; Feb 1 Retainer</p>
+        <h2>2027 Implementation Gantt Chart</h2>
+        <p class="section-intro">Preliminary work opens <strong>Monday, January 4, 2027</strong>. Off-peak activation and the 11-month retainer run from <strong>Monday, February 1 to December 31, 2027</strong>.</p>
+        <div class="gantt" id="gantt-chart" aria-label="2027 Project Gantt Chart"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 14: DIRECT LINE & NEXT MEETING -->
+    <section id="begin" class="section section-dark">
+      <div class="container split-grid">
+        <div>
+          <p class="eyebrow eyebrow-light">Direct Line &middot; Next Step</p>
+          <h2>Let&rsquo;s Begin the <span class="accent-script light-script">Conversation</span></h2>
+          <p class="lead-light">A legacy begins with one decision. Let&rsquo;s walk the properties, align the baseline, and confirm our schedule ahead of Monday, January 4 and Monday, February 1, 2027.</p>
+          <p class="contact-line"><strong>First Take &times; &bull;&bull;&bull;UNINTERRUPTED</strong><br /><code>[Lead Name &middot; Phone / WhatsApp &middot; Email]</code></p>
+          <ul class="clean-list light">
+            <li>Property data &amp; recent booking/financial records</li>
+            <li>Site walk of all four properties &amp; Ha Penapena plot</li>
+            <li>Named Phomolo approval lead &amp; staff interview access</li>
+            <li>First private family legacy conversation</li>
+          </ul>
+        </div>
+        <form id="meeting-form" class="meeting-card">
+          <h3>Book Follow-Up Meeting</h3>
+          <label>Full Name &amp; Role<input type="text" name="name" required placeholder="Mrs. Kanetsi / Representative" /></label>
+          <label>Email or WhatsApp<input type="text" name="contact" required placeholder="name@domain.com / +266..." /></label>
+          <label>Preferred Meeting Date<input type="date" name="date" min="2027-01-04" value="2027-01-04" required /></label>
+          <label>Did the proposal come across clearly?
+            <select name="clarity">
+              <option>Yes &mdash; clear and ready to align terms</option>
+              <option>Mostly &mdash; a few points to walk through</option>
+              <option>Let&rsquo;s talk through the structure together</option>
+            </select>
+          </label>
+          <label>Discuss the four-month gap &amp; long-haul pacing?
+            <select name="gap">
+              <option>No need &mdash; straight to January 2027 action</option>
+              <option>Yes &mdash; let&rsquo;s align briefly on the call</option>
+            </select>
+          </label>
+          <fieldset class="checkbox-group">
+            <legend>Priority Areas</legend>
+            <label><input type="checkbox" name="focus" value="The Stay" checked /> The Stay</label>
+            <label><input type="checkbox" name="focus" value="Ha Penapena Farm" /> Ha Penapena Farm</label>
+            <label><input type="checkbox" name="focus" value="The Archive" /> The Archive</label>
+            <label><input type="checkbox" name="focus" value="IP & Fees" /> IP &amp; Fees</label>
+          </fieldset>
+          <label>Notes / Questions<textarea name="notes" rows="3" placeholder="Any bracketed terms, dates, or priorities..."></textarea></label>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026&ndash;2027 First Take &times; &bull;&bull;&bull;UNINTERRUPTED. All rights reserved. This proposal, its concepts, frameworks, methods, structures, and content are confidential and protected by copyright. They may not be copied, adapted, shared, or implemented without written agreement.</p>
+      <p>Institutional Systems Translation Framework&trade; is a methodology of First Take &times; &bull;&bull;&bull;UNINTERRUPTED.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
